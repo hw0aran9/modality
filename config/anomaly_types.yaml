@@ -1,0 +1,35 @@
+anomaly_types:
+  burner:
+    id: 0
+    name: Жарка
+    damage_type: thermal
+    base_damage: 15
+    artifact_type: fire_crystal
+
+  electro:
+    id: 1
+    name: Электроловушка
+    damage_type: electric
+    base_damage: 20
+    artifact_type: lightning
+
+  psi_fog:
+    id: 2
+    name: Туман Разума
+    damage_type: psi
+    base_damage: 10
+    artifact_type: illusion_mask
+
+  acid:
+    id: 3
+    name: Кислотное Болото
+    damage_type: rupture
+    base_damage: 12
+    artifact_type: toxic_crystal
+
+  ice_crack:
+    id: 4
+    name: Ледяная Трещина
+    damage_type: thermal
+    base_damage: 18
+    artifact_type: crystal_glacier

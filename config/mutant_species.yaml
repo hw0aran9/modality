@@ -1,0 +1,220 @@
+mutant_species:
+  blind_dog:
+    species: BLIND_DOG
+    genus: CANINE
+    name: Слепой пёс
+    base_strength: 3
+    base_endurance: 4
+    base_agility: 7
+    base_aggression: 60
+    base_organization: 40
+    base_survival_instinct: 50
+    base_hp: 80
+    mass_grams: 25000
+    view_range: 8
+    resistances:
+      impact: 5
+      rupture: 0
+      electric: 0
+      thermal: 5
+      psi: 0
+      radiation: 10
+      kinetic: 0
+
+  pseudodog:
+    species: PSEUDODOG
+    genus: CANINE
+    name: Псевдопёс
+    base_strength: 5
+    base_endurance: 6
+    base_agility: 8
+    base_aggression: 75
+    base_organization: 60
+    base_survival_instinct: 40
+    base_hp: 120
+    mass_grams: 35000
+    view_range: 12
+    resistances:
+      impact: 10
+      rupture: 5
+      electric: 0
+      thermal: 10
+      psi: 20
+      radiation: 15
+      kinetic: 5
+
+  flesh:
+    species: FLESH
+    genus: UNGULATE
+    name: Плоть
+    base_strength: 4
+    base_endurance: 5
+    base_agility: 3
+    base_aggression: 30
+    base_organization: 20
+    base_survival_instinct: 70
+    base_hp: 100
+    mass_grams: 60000
+    view_range: 10
+    resistances:
+      impact: 15
+      rupture: 10
+      electric: 0
+      thermal: 5
+      psi: 0
+      radiation: 20
+      kinetic: 10
+
+  boar:
+    species: BOAR
+    genus: UNGULATE
+    name: Кабан
+    base_strength: 8
+    base_endurance: 8
+    base_agility: 4
+    base_aggression: 50
+    base_organization: 30
+    base_survival_instinct: 40
+    base_hp: 200
+    mass_grams: 80000
+    view_range: 8
+    resistances:
+      impact: 25
+      rupture: 15
+      electric: 0
+      thermal: 10
+      psi: 0
+      radiation: 15
+      kinetic: 20
+
+  controller:
+    species: CONTROLLER
+    genus: PSI_CREATURE
+    name: Контролёр
+    base_strength: 4
+    base_endurance: 5
+    base_agility: 3
+    base_aggression: 80
+    base_organization: 90
+    base_survival_instinct: 60
+    base_hp: 150
+    mass_grams: 70000
+    view_range: 20
+    resistances:
+      impact: 5
+      rupture: 5
+      electric: 10
+      thermal: 5
+      psi: 80
+      radiation: 30
+      kinetic: 5
+
+  burer:
+    species: BURER
+    genus: PSI_CREATURE
+    name: Бюрер
+    base_strength: 6
+    base_endurance: 7
+    base_agility: 3
+    base_aggression: 70
+    base_organization: 70
+    base_survival_instinct: 50
+    base_hp: 180
+    mass_grams: 90000
+    view_range: 15
+    resistances:
+      impact: 20
+      rupture: 15
+      electric: 10
+      thermal: 10
+      psi: 60
+      radiation: 25
+      kinetic: 30
+
+  zombie:
+    species: ZOMBIE
+    genus: HUMANOID
+    name: Зомби
+    base_strength: 5
+    base_endurance: 10
+    base_agility: 1
+    base_aggression: 90
+    base_organization: 5
+    base_survival_instinct: 0
+    base_hp: 250
+    mass_grams: 75000
+    view_range: 6
+    resistances:
+      impact: 30
+      rupture: 20
+      electric: 0
+      thermal: 0
+      psi: 100
+      radiation: 100
+      kinetic: 15
+
+  bloodsucker:
+    species: BLOODSUCKER
+    genus: HUMANOID
+    name: Кровосос
+    base_strength: 9
+    base_endurance: 8
+    base_agility: 9
+    base_aggression: 85
+    base_organization: 30
+    base_survival_instinct: 50
+    base_hp: 300
+    mass_grams: 100000
+    view_range: 18
+    resistances:
+      impact: 20
+      rupture: 15
+      electric: 5
+      thermal: 10
+      psi: 30
+      radiation: 20
+      kinetic: 15
+
+  tushkano:
+    species: TUSHKANO
+    genus: RODENT
+    name: Тушкано
+    base_strength: 1
+    base_endurance: 2
+    base_agility: 10
+    base_aggression: 40
+    base_organization: 70
+    base_survival_instinct: 80
+    base_hp: 20
+    mass_grams: 3000
+    view_range: 6
+    resistances:
+      impact: 0
+      rupture: 0
+      electric: 0
+      thermal: 0
+      psi: 0
+      radiation: 5
+      kinetic: 0
+
+  rat:
+    species: RAT
+    genus: RODENT
+    name: Крыса
+    base_strength: 1
+    base_endurance: 2
+    base_agility: 8
+    base_aggression: 30
+    base_organization: 50
+    base_survival_instinct: 90
+    base_hp: 15
+    mass_grams: 2000
+    view_range: 5
+    resistances:
+      impact: 0
+      rupture: 0
+      electric: 0
+      thermal: 0
+      psi: 0
+      radiation: 10
+      kinetic: 0

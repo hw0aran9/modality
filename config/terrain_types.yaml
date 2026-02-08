@@ -1,0 +1,56 @@
+terrain_types:
+  ground:
+    id: 0
+    name: Земля
+    speed_modifier: 1.0
+    passable: true
+    visibility_modifier: 1.0
+    cover_bonus: 0.0
+
+  asphalt:
+    id: 1
+    name: Асфальт
+    speed_modifier: 1.2
+    passable: true
+    visibility_modifier: 1.0
+    cover_bonus: 0.0
+
+  forest:
+    id: 2
+    name: Лес
+    speed_modifier: 0.6
+    passable: true
+    visibility_modifier: 0.4
+    cover_bonus: 0.5
+
+  bushes:
+    id: 3
+    name: Кустарники
+    speed_modifier: 0.8
+    passable: true
+    visibility_modifier: 0.7
+    cover_bonus: 0.3
+
+  shallow_water:
+    id: 4
+    name: Неглубокая вода
+    speed_modifier: 0.3
+    passable: true
+    visibility_modifier: 1.0
+    cover_bonus: 0.0
+
+  swamp:
+    id: 5
+    name: Болото
+    speed_modifier: 0.3
+    passable: true
+    visibility_modifier: 0.8
+    cover_bonus: 0.0
+
+  deep_water:
+    id: 6
+    name: Глубокая вода
+    speed_modifier: 0.0
+    passable: false
+    visibility_modifier: 1.0
+    cover_bonus: 0.0

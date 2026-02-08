@@ -1,0 +1,27 @@
+anomalies:
+- anomaly_type: BURNER
+  center_x: 50
+  center_y: 50
+  id: 1
+  is_active: true
+  is_dynamic: false
+  power: 1.5
+  radius: 10.0
+locations:
+- danger_level: 3
+  id: 1
+  name: Тестовая локация
+  polygon:
+  - - 10
+    - 10
+  - - 10
+    - 30
+  - - 30
+    - 30
+  - - 30
+    - 10
+map_info:
+  height: 100
+  width: 100
+pois: []
+service_points: []
